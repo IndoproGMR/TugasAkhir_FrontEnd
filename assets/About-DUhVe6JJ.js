@@ -1,0 +1,1 @@
+import{j as i,L as t}from"./index-D_5-egu4.js";import"./charts-WMmhYr-7.js";function a(){return i.jsxs(i.Fragment,{children:[i.jsx("h1",{children:"About"}),i.jsx(t,{to:"/validasi",children:"validasi"})]})}export{a as default};

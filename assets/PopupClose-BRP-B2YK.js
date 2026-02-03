@@ -1,0 +1,1 @@
+import{j as e}from"./index-D_5-egu4.js";import{b as o}from"./charts-WMmhYr-7.js";function t(){return o.useEffect(()=>{const s=new URLSearchParams(window.location.search).get("user");window.opener&&window.opener.postMessage({status:"success",user:s},"*"),window.close()},[]),e.jsx("p",{children:"Login berhasil. Anda bisa menutup halaman ini."})}export{t as default};

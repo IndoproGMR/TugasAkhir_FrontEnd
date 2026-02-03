@@ -1,0 +1,1 @@
+import{j as t,T as r}from"./index-D_5-egu4.js";function m({tulisan:e}){const s=e.split("<>").map(i=>i.trim()),n=s[0]??"",o=s[1]??"",c=s[2]??"format belum mendukung";return t.jsx("div",{className:"space-y-1",children:t.jsxs(r,{content:c,children:[t.jsx("p",{className:"font-semibold",children:n}),o&&t.jsx("p",{children:o})]})})}export{m as T};

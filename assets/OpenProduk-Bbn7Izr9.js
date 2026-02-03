@@ -1,0 +1,1 @@
+import{j as t,B as o,L as n}from"./index-D_5-egu4.js";function a({LinkAkses:r}){return t.jsx(o,{as:n,to:`https://www.indoprogmr.my.id/produk/${r}`,target:"_blank",children:"Buka Produk"})}export{a as O};
